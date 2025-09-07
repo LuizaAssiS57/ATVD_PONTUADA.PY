@@ -5,12 +5,14 @@ salario = float(input("Informe a renda mensal do solicitante: "))
 emprestimo = float(input("Informe o valor do empréstimo desejado: "))
 prestacoes = int(input("Informe o número de prestações que deseja pagar: "))
 
-total_emprestimo = salario * 10
-valor_prestacoes = salario * 0.30
+valor_prestacoes = emprestimo / prestacoes
 
-if prestacoes < valor_prestacoes or emprestimo < total_emprestimo:
-    print("Empréstimo negado!")
+mxm_emprestimo = salario * 10
+mxm_prestacoes = salario * 0.30
+
+if emprestimo > mxm_emprestimo:
+    print("Empréstimo negado! Valor acima do limite.")
+elif valor_prestacoes > mxm_prestacoes:
+    print("Empréstimo negado! Valor acima de 30% da renda mensal")
 else:
     print("Empréstimo aprovado!")
-
-#Algo está dando errado.

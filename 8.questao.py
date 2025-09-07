@@ -9,7 +9,7 @@ Amarelo   R$ 30,00
 Vermelho  R$ 40,00
 """)
 
-cor = input("Código(cor) do CD: ")
+cor = input("Código(cor) do CD: ").lower()
 
 match cor:
     case "verde":
@@ -21,4 +21,5 @@ match cor:
     case "vermelho":
         preco = 40.0
 
-print(f"O preço do CD escolhido foi: R$ {preco}")
+print(f"Código do CD: {cor}")
+print(f"Preço do CD: R$ {preco}")
